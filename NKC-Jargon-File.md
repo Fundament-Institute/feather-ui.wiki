@@ -1,0 +1,1 @@
+This page collects the names and concepts of the NKC prototype for use in unifying concepts and terminology with other prototypes to pick names for the parts of the main version.
